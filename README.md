@@ -15,6 +15,7 @@ This site extracts the knowledge the paper relies on — every concept, symbol a
 | [Section IV bilingual print PDF](https://pnmiracle.github.io/ece723-distributed-estimation/assets/downloads/ECE723_SectionIV_Bilingual.pdf) | Full achievability section with 25 bilingual heading guides and 135 numbered equations; English left, Chinese right. |
 | [Lecture review](https://pnmiracle.github.io/ece723-distributed-estimation/lecture-review.html?lang=en) | The lecture that introduced the paper, split into seven segments with summaries, plain-language explanations, takeaways, English expressions from class and self-check questions (English / Chinese / both). |
 | [Lecture script, eqs. (150)–(230)](https://pnmiracle.github.io/ece723-distributed-estimation/lecture-script.html) | A word-for-word English blackboard lecture for the second half of Section III: big picture first, the key derivations on a three-panel board plan, timing for a ~55-minute talk, a rehearsal timer, and backup answers. Switch between full, script-only and board-only views. Source: `tools/lecture-script/` (`node tools/lecture-script/build.js`). |
+| [Converse talk script](https://pnmiracle.github.io/ece723-distributed-estimation/converse-script.html) | Word-for-word script for `converse-slides.html`, one paragraph per click, with timing (~43 min). Opens with a Bernoulli running example (one coin, eight students, eight bits) before the proof. |
 
 Use the `中` switch on the guides to read in Chinese. The lower-bound equation reader shows both languages together.
 
